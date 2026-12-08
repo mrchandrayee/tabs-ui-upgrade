@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d1528"><title>Tabs UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>TABS UI UPGRADE</h1><p>HTML | CSS</p></header>
+  <section class="demo">
+    <h2>Basic Tabs</h2>
+    <div class="basic-tabs" role="tablist" aria-label="Basic dashboard tabs">
+      <button class="basic-tab active" role="tab" aria-selected="true" data-basic="overview">Overview</button>
+      <button class="basic-tab" role="tab" aria-selected="false" data-basic="reports">Reports</button>
+      <button class="basic-tab" role="tab" aria-selected="false" data-basic="settings">Settings</button>
+    </div>
+    <article class="basic-panel" aria-live="polite">
+      <h3 id="basic-title">Dashboard Overview</h3>
+      <p id="basic-description">View reports, monitor activity and manage settings from a single place.</p>
+    </article>
+  </section>
+  <section class="demo premium-demo">
+    <h2>Premium Tabs</h2>
+    <div class="premium-tabs" role="tablist" aria-label="Premium dashboard tabs">
+      <span class="indicator" aria-hidden="true"></span>
+      <button class="premium-tab active" role="tab" aria-selected="true" data-premium="dashboard">Dashboard</button>
+      <button class="premium-tab" role="tab" aria-selected="false" data-premium="analytics">Analytics</button>
+      <button class="premium-tab" role="tab" aria-selected="false" data-premium="insights">Insights</button>
+    </div>
+    <article class="premium-panel" aria-live="polite">
+      <span class="pro-badge">PRO</span>
+      <h3 id="premium-title">AI Analytics Dashboard</h3>
+      <p id="premium-description">Track performance with real-time insights, advanced reports and smart recommendations.</p>
+      <div class="metrics">
+        <div class="metric"><span>Revenue</span><strong id="metric-revenue">$24K</strong></div>
+        <div class="metric"><span>Growth</span><strong id="metric-growth">+18%</strong></div>
+        <div class="metric"><span>Users</span><strong id="metric-users">2.4K</strong></div>
+      </div>
+    </article>
+  </section>
+  <section class="code-showcase" aria-label="Code examples">
+    <div class="code-window"><div class="lights"><i></i><i></i><i></i></div><pre><code>&lt;div class="premium-tabs"&gt;
+  &lt;div class="indicator"&gt;&lt;/div&gt;
+  &lt;button class="premium-tab active"&gt;
+    Dashboard
+  &lt;/button&gt;
+&lt;/div&gt;</code></pre></div>
+    <div class="code-window"><div class="lights"><i></i><i></i><i></i></div><pre><code>.indicator {
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6
+  );
+  transition: .4s ease;
+  box-shadow: 0 8px 20px
+    #6366f144;
+}</code></pre></div>
+  </section>
+  <footer>FOLLOW FOR MORE<br>UI INSPIRATION 🚀</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
